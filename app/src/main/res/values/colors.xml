@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#00E676</color>
+
+    <!-- Fond -->
+    <color name="background_dark">#1A1A2E</color>
+    <color name="surface">#16213E</color>
+    <color name="card_bg">#0F3460</color>
+
+    <!-- Capteurs — couleurs de courbes -->
+    <color name="color_accel_x">#FF5252</color>
+    <color name="color_accel_y">#69F0AE</color>
+    <color name="color_accel_z">#40C4FF</color>
+
+    <color name="color_gyro_x">#FF6D00</color>
+    <color name="color_gyro_y">#C6FF00</color>
+    <color name="color_gyro_z">#EA80FC</color>
+
+    <color name="color_mag">#FFD740</color>
+    <color name="color_temp">#FF6E40</color>
+    <color name="color_humidity">#40C4FF</color>
+
+    <!-- Boussole -->
+    <color name="compass_gold">#E8C97B</color>
+    <color name="compass_north">#FF3D3D</color>
+
+    <!-- Badges capteurs -->
+    <color name="badge_wakeup">#FF6D00</color>
+    <color name="badge_normal">#1565C0</color>
+
+    <!-- Activité -->
+    <color name="activity_still">#B0BEC5</color>
+    <color name="activity_walk">#69F0AE</color>
+    <color name="activity_run">#FF5252</color>
+    <color name="activity_vehicle">#40C4FF</color>
+
+    <!-- Texte -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+</resources>

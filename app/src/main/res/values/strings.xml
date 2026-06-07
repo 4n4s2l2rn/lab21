@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab21 — Capteurs Android</string>
+    <string name="sensor_list_title">Capteurs disponibles</string>
+
+    <!-- Navigation -->
+    <string name="nav_environment">Environnement</string>
+    <string name="nav_motion">Mouvement</string>
+    <string name="nav_compass">Boussole</string>
+    <string name="nav_activity">Activité</string>
+
+    <!-- Environnement -->
+    <string name="label_temperature">Température</string>
+    <string name="label_humidity">Humidité</string>
+    <string name="label_proximity">Proximité</string>
+    <string name="label_magnetic">Champ magnétique</string>
+    <string name="not_available">Capteur non disponible</string>
+    <string name="near">Proche</string>
+    <string name="far">Loin</string>
+
+    <!-- Mouvement -->
+    <string name="label_accelerometer">Accéléromètre (m/s²)</string>
+    <string name="label_gravity">Gravité (m/s²)</string>
+    <string name="label_gyroscope">Gyroscope (rad/s)</string>
+    <string name="label_x">X</string>
+    <string name="label_y">Y</string>
+    <string name="label_z">Z</string>
+
+    <!-- Compteur de pas -->
+    <string name="label_steps">Pas (session)</string>
+    <string name="label_distance">Distance estimée</string>
+    <string name="label_total_steps">Total appareil</string>
+    <string name="btn_reset_steps">Réinitialiser session</string>
+
+    <!-- Boussole -->
+    <string name="label_azimuth">Azimuth</string>
+    <string name="label_direction">Direction</string>
+
+    <!-- Activité -->
+    <string name="label_activity">Activité détectée</string>
+    <string name="label_confidence">Confiance</string>
+    <string name="label_variance">Variance</string>
+
+    <!-- Menu -->
+    <string name="menu_sensor_list">Liste des capteurs</string>
+</resources>
